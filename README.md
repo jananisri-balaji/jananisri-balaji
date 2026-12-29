@@ -31,17 +31,3 @@ I'm passionate about technology, programming, and building practical, accessible
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jananisri-balaji&show_icons=true&theme=tokyonight&hide_border=true)
-
-<br/>
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jananisri-balaji&layout=compact&theme=tokyonight&hide_border=true)
-
-<br/>
-
-![GitHub Streak](https://streak-stats.demolab.com?user=jananisri-balaji&theme=tokyonight&hide_border=true)
-
----
