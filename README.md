@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey there! 👋 I'm Janani Sri
 
-<!--
-**jananisri-balaji/jananisri-balaji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE (Artificial Intelligence) Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub! I'm passionate about technology, programming, and exploring innovative solutions to real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+- 🎓 Computer Science Engineering student specializing in AI.
+- 💡 Interested in Artificial Intelligence and Software Development.
+- 🌱 Continuously learning and exploring new technologies.
+- 🚀 Enjoy building projects and improving my problem-solving skills.
+
+### 💻 Tech Stack
+- **Languages:** Python, Java, C
+- **Web:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
+
+### 🎯 Current Focus
+- Strengthening programming fundamentals.
+- Exploring AI and Machine Learning.
+- Building practical web development projects.
+
+### 🌐 Connect
+- GitHub: [jananisri-balaji](https://github.com/jananisri-balaji)
+
+*Learning something new every day. Building one project at a time!* ✨
