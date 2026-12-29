@@ -34,6 +34,14 @@ I'm passionate about technology, programming, and building practical, accessible
 
 ### 📊 GitHub Stats
 
-![Janani Sri's GitHub Stats](https://github-readme-stats.shion.dev/api?username=jananisri-balaji&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jananisri-balaji&show_icons=true&theme=tokyonight&hide_border=true)
+
 <br/>
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=jananisri-balaji&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jananisri-balaji&layout=compact&theme=tokyonight&hide_border=true)
+
+<br/>
+
+![GitHub Streak](https://streak-stats.demolab.com?user=jananisri-balaji&theme=tokyonight&hide_border=true)
+
+---
